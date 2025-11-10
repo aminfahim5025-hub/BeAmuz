@@ -1,0 +1,91 @@
+/* === Header Base === */
+.header {
+  /* width: 100%; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* === Logo === */
+.logo h2 {
+  color: #5a2ecf;
+  font-weight: 700;
+  font-size: 1.6rem;
+  letter-spacing: 0.5px;
+}
+
+/* === Right Side === */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-right .icon {
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #444;
+}
+
+.login-btn {
+  color: #5a2ecf;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-btn {
+  background: #5a2ecf;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #4620a3;
+}
+
+/* === Menu Button (mobile) === */
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  color: #333;
+  cursor: pointer;
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  .header-right {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .search-container {
+    flex: 1;
+    max-width: 300px;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .search-container {
+    width: 100%;
+    margin-top: 10px;
+    order: 3;
+  }
+}

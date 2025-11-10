@@ -1,0 +1,14 @@
+.course-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px 0;
+}
+
+.no-results {
+  text-align: center;
+  color: gray;
+  font-size: 18px;
+  padding: 40px;
+}

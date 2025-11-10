@@ -1,0 +1,45 @@
+.courses-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+.page-title {
+  font-size: 32px;
+  text-align: center;
+  color: #222;
+  margin-bottom: 30px;
+}
+
+.courses-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.search-input {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 260px;
+  font-size: 15px;
+}
+
+.category-select {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  font-size: 15px;
+}
+
+@media (max-width: 600px) {
+  .courses-controls {
+    flex-direction: column;
+  }
+  .search-input, .category-select {
+    width: 100%;
+  }
+}
